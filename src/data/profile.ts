@@ -24,7 +24,7 @@ export const profile: ProfileData = {
   education: {
     period: "2024–Present",
     institution: "Universitas PGRI Ronggolawe Tuban",
-    degree: "B.Sc. in Informatics Engineering (Faculty of Engineering)",
+    degree: "S1 Informatics Engineering (Faculty of Engineering)",
   },
   experience: [
     {
@@ -32,8 +32,20 @@ export const profile: ProfileData = {
       role: "Founder & CDO (Chief Design Officer) of Klympos",
     },
     {
-      period: "2026",
-      role: "CO Sie DEKDOK (INEFEST) & Coordinator 1 of Cadre Development Department (HIMA-TIF)",
+      period: "2026–Present",
+      role: "Executive Board of the Kominfo Department (HIMA-TIF)",
+    },
+    {
+      period: "2026–Present",
+      role: "Executive Board of Publications Division (KSRR)",
+    },
+    {
+      period: "2025–2026",
+      role: "Coordinator Sie Dekdok (INEFEST)",
+    },
+    {
+      period: "2025–2026",
+      role: "Coordinator 1 of Cadre Development Department (HIMA-TIF)",
     },
   ],
   languages: [
@@ -44,6 +56,6 @@ export const profile: ProfileData = {
   socials: [
     { label: "GitHub", href: "https://github.com/IzzySecre" },
     { label: "Instagram", href: "https://www.instagram.com/_caturrohman/" },
-    { label: "Email", href: "mailto:elharohman1007@gmail.com" },
+    { label: "WhatsApp", href: "https://wa.me/6288994135241" },
   ],
 };
